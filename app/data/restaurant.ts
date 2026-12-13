@@ -26,7 +26,7 @@ export const restaurant = {
   socials: [
     {
       label: "Instagram",
-      url: "https://www.instagram.com/kanoorestaurant.ps/",
+      url: "https://www.instagram.com/kanoonrestaurant.ps/",
     },
     {
       label: "Facebook",
